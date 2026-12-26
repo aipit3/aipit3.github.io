@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tải file</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f5f6f8; --fg: #1b1f24; --muted: #59636e; --btn: #1a5fd0; --btn-hover: #164fae; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171b; --fg: #eceff2; --muted: #a0a9b3; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; padding: 24px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; text-align: center;
+  }
+  h1 { margin: 0 0 24px; font-size: 28px; line-height: 1.2; }
+  .download {
+    display: inline-block; padding: 16px 32px; border-radius: 10px;
+    background: var(--btn); color: #fff; font-size: 18px; font-weight: 600; text-decoration: none;
+  }
+  .download:hover { background: var(--btn-hover); }
+  .download:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+  p { margin: 16px 0 0; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tải file</h1>
+  <a class="download" href="https://files.catbox.moe/e0oy4q.zip">Tải file ZIP</a>
+  <p>File e0oy4q.zip, tải từ files.catbox.moe</p>
+</main>
+</body>
+</html>
